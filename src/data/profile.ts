@@ -16,7 +16,7 @@ export type Profile = {
 export const profile: Profile = {
   name: "이우창",
   bio: "문장노동 하던 사람",
-  avatarUrl: "https://placehold.co/150x150/orange/white",
+  avatarUrl: "/profile.jpg",
   links: [
     { id: "github", title: "GitHub", url: "https://github.com" },
     { id: "linkedin", title: "LinkedIn", url: "https://www.linkedin.com" },
