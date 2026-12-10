@@ -15,11 +15,11 @@ export type Profile = {
 // TODO: 실제 내용으로 채우기 전까지 사용하는 더미 데이터입니다.
 export const profile: Profile = {
   name: "이우창",
-  bio: "문장 노동 하던 사람",
-  avatarUrl: "https://placehold.co/200x200.png?text=Photo",
+  bio: "문장노동 하던 사람",
+  avatarUrl: "/profile.jpg",
   links: [
-    { id: "github", title: "GitHub", url: "https://github.com" },
-    { id: "linkedin", title: "LinkedIn", url: "https://www.linkedin.com" },
-    { id: "blog", title: "Blog", url: "https://example.com/blog" },
+    { id: "github", title: "🐙 깃허브", url: "https://github.com/sentence-labor" },
+    { id: "blog", title: "✍️ 블로그", url: "https://blog.naver.com/notunez" },
+    { id: "email", title: "📧 이메일", url: "mailto:notunez@naver.com" },
   ],
 };
