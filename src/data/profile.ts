@@ -15,8 +15,8 @@ export type Profile = {
 // TODO: 실제 내용으로 채우기 전까지 사용하는 더미 데이터입니다.
 export const profile: Profile = {
   name: "이우창",
-  bio: "문장 노동 하던 사람",
-  avatarUrl: "https://placehold.co/200x200.png?text=Photo",
+  bio: "문장노동 하던 사람",
+  avatarUrl: "https://placehold.co/150x150/orange/white",
   links: [
     { id: "github", title: "GitHub", url: "https://github.com" },
     { id: "linkedin", title: "LinkedIn", url: "https://www.linkedin.com" },
